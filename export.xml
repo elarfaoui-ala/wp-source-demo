@@ -1,0 +1,1203 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0"
+  xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>Atelier Démo (site fictif)</title>
+  <link>https://atelier-demo.example</link>
+  <description>Export de démonstration pour une migration WordPress vers Astro.</description>
+  <pubDate>Thu, 20 Jun 2024 09:00:00 +0000</pubDate>
+  <language>fr-FR</language>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:base_site_url>https://atelier-demo.example</wp:base_site_url>
+  <wp:base_blog_url>https://atelier-demo.example</wp:base_blog_url>
+  <wp:author>
+    <wp:author_id>1</wp:author_id>
+    <wp:author_login>redacteur</wp:author_login>
+    <wp:author_name><![CDATA[Rédaction Atelier Démo]]></wp:author_name>
+    <wp:author_email>redaction@atelier-demo.example</wp:author_email>
+  </wp:author>
+  <wp:generator>wordpress</wp:generator>
+  <wp:category>
+    <wp:term_id>1</wp:term_id>
+    <wp:category_nicename>conseils</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Conseils]]></wp:cat_name>
+    <wp:category_description><![CDATA[Méthodes et bonnes pratiques du web.]]></wp:category_description>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>2</wp:term_id>
+    <wp:category_nicename>technique</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Technique]]></wp:cat_name>
+    <wp:category_description><![CDATA[Notes d’implémentation et performance.]]></wp:category_description>
+  </wp:category>
+  <wp:category>
+    <wp:term_id>3</wp:term_id>
+    <wp:category_nicename>agence</wp:category_nicename>
+    <wp:category_parent></wp:category_parent>
+    <wp:cat_name><![CDATA[Agence]]></wp:cat_name>
+    <wp:category_description><![CDATA[Vie du studio et coulisses des projets.]]></wp:category_description>
+  </wp:category>
+  <wp:tag>
+    <wp:term_id>11</wp:term_id>
+    <wp:tag_slug>performance</wp:tag_slug>
+    <wp:tag_name><![CDATA[performance]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>12</wp:term_id>
+    <wp:tag_slug>seo</wp:tag_slug>
+    <wp:tag_name><![CDATA[seo]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>13</wp:term_id>
+    <wp:tag_slug>accessibilite</wp:tag_slug>
+    <wp:tag_name><![CDATA[accessibilité]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>14</wp:term_id>
+    <wp:tag_slug>astro</wp:tag_slug>
+    <wp:tag_name><![CDATA[astro]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>15</wp:term_id>
+    <wp:tag_slug>wordpress</wp:tag_slug>
+    <wp:tag_name><![CDATA[wordpress]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>16</wp:term_id>
+    <wp:tag_slug>design</wp:tag_slug>
+    <wp:tag_name><![CDATA[design]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>17</wp:term_id>
+    <wp:tag_slug>securite</wp:tag_slug>
+    <wp:tag_name><![CDATA[sécurité]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>18</wp:term_id>
+    <wp:tag_slug>contenu</wp:tag_slug>
+    <wp:tag_name><![CDATA[contenu]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>19</wp:term_id>
+    <wp:tag_slug>analytics</wp:tag_slug>
+    <wp:tag_name><![CDATA[analytics]]></wp:tag_name>
+  </wp:tag>
+  <wp:tag>
+    <wp:term_id>20</wp:term_id>
+    <wp:tag_slug>automatisation</wp:tag_slug>
+    <wp:tag_name><![CDATA[automatisation]]></wp:tag_name>
+  </wp:tag>
+  <item>
+    <title><![CDATA[Pourquoi migrer un site WordPress vers Astro]]></title>
+    <link>https://atelier-demo.example/conseils/pourquoi-migrer-wordpress-vers-astro/</link>
+    <pubDate>Wed, 04 Sep 2024 09:30:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=101</guid>
+    <description><![CDATA[Un site vitrine ne mérite pas toujours un CMS complet. Retour sur les critères qui justifient une migration.]]></description>
+    <content:encoded><![CDATA[<p>Un site vitrine ne mérite pas toujours un CMS complet. Retour sur les critères qui justifient une migration.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Pourquoi migrer un site WordPress vers Astro » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-01.svg" alt="Illustration de l’article Pourquoi migrer un site WordPress vers Astro" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Le coût réel d’un CMS pour un site peu mis à jour</li><li>Ce que change un builds statique en performance</li><li>Les critères qui font rester sous WordPress</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Un site vitrine ne mérite pas toujours un CMS complet. Retour sur les critères qui justifient une migration.]]></excerpt:encoded>
+    <wp:post_id>101</wp:post_id>
+    <wp:post_date>2024-09-04 09:30:00</wp:post_date>
+    <wp:post_date_gmt>2024-09-04 09:30:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>pourquoi-migrer-wordpress-vers-astro</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="conseils"><![CDATA[Conseils]]></category>
+    <category domain="tag" nicename="wordpress"><![CDATA[wordpress]]></category>
+    <category domain="tag" nicename="astro"><![CDATA[astro]]></category>
+    <category domain="tag" nicename="performance"><![CDATA[performance]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[301]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Audit technique : les 12 points à vérifier avant de migrer]]></title>
+    <link>https://atelier-demo.example/conseils/audit-technique-avant-migration/</link>
+    <pubDate>Wed, 18 Sep 2024 10:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=102</guid>
+    <description><![CDATA[Redirections, images, scripts tiers : la checklist que nous appliquons avant toute refonte.]]></description>
+    <content:encoded><![CDATA[<p>Redirections, images, scripts tiers : la checklist que nous appliquons avant toute refonte.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Audit technique : les 12 points à vérifier avant de migrer » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-02.svg" alt="Illustration de l’article Audit technique : les 12 points à vérifier avant de migrer" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Cartographier les URL indexées</li><li>Mesurer le poids réel des scripts tiers</li><li>Repérer les contenus orphelins</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Redirections, images, scripts tiers : la checklist que nous appliquons avant toute refonte.]]></excerpt:encoded>
+    <wp:post_id>102</wp:post_id>
+    <wp:post_date>2024-09-18 10:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-09-18 10:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>audit-technique-avant-migration</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="conseils"><![CDATA[Conseils]]></category>
+    <category domain="tag" nicename="seo"><![CDATA[seo]]></category>
+    <category domain="tag" nicename="performance"><![CDATA[performance]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[302]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Structurer ses permaliens pour éviter les 404]]></title>
+    <link>https://atelier-demo.example/technique/structurer-ses-permaliens/</link>
+    <pubDate>Wed, 02 Oct 2024 14:15:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=103</guid>
+    <description><![CDATA[Une arborescence d’URL stable simplifie la migration et protège le référencement.]]></description>
+    <content:encoded><![CDATA[<p>Une arborescence d’URL stable simplifie la migration et protège le référencement.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Structurer ses permaliens pour éviter les 404 » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-03.svg" alt="Illustration de l’article Structurer ses permaliens pour éviter les 404" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Choisir une structure lisible dès le départ</li><li>Documenter chaque changement d’URL</li><li>Tester les 301 en production</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Une arborescence d’URL stable simplifie la migration et protège le référencement.]]></excerpt:encoded>
+    <wp:post_id>103</wp:post_id>
+    <wp:post_date>2024-10-02 14:15:00</wp:post_date>
+    <wp:post_date_gmt>2024-10-02 14:15:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>structurer-ses-permaliens</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="technique"><![CDATA[Technique]]></category>
+    <category domain="tag" nicename="seo"><![CDATA[seo]]></category>
+    <category domain="tag" nicename="wordpress"><![CDATA[wordpress]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[303]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Images WebP et AVIF : le guide pratique]]></title>
+    <link>https://atelier-demo.example/technique/images-webp-et-avif/</link>
+    <pubDate>Wed, 16 Oct 2024 11:45:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=104</guid>
+    <description><![CDATA[Conversion, qualité perceptuelle et stratégie de fallback sans casser le rendu.]]></description>
+    <content:encoded><![CDATA[<p>Conversion, qualité perceptuelle et stratégie de fallback sans casser le rendu.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Images WebP et AVIF : le guide pratique » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-04.svg" alt="Illustration de l’article Images WebP et AVIF : le guide pratique" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Convertir depuis les originaux, jamais depuis une miniature</li><li>Choisir une qualité par type de visuel</li><li>Mesurer le gain avant de généraliser</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Conversion, qualité perceptuelle et stratégie de fallback sans casser le rendu.]]></excerpt:encoded>
+    <wp:post_id>104</wp:post_id>
+    <wp:post_date>2024-10-16 11:45:00</wp:post_date>
+    <wp:post_date_gmt>2024-10-16 11:45:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>images-webp-et-avif</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="technique"><![CDATA[Technique]]></category>
+    <category domain="tag" nicename="performance"><![CDATA[performance]]></category>
+    <category domain="tag" nicename="design"><![CDATA[design]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[304]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Content Collections et typage : le réflexe à prendre]]></title>
+    <link>https://atelier-demo.example/technique/content-collections-et-typage/</link>
+    <pubDate>Wed, 30 Oct 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=105</guid>
+    <description><![CDATA[Typer son contenu permet de détecter les erreurs avant la mise en ligne.]]></description>
+    <content:encoded><![CDATA[<p>Typer son contenu permet de détecter les erreurs avant la mise en ligne.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Content Collections et typage : le réflexe à prendre » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-05.svg" alt="Illustration de l’article Content Collections et typage : le réflexe à prendre" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Définir un schéma par type de contenu</li><li>Valider les champs obligatoires à la compilation</li><li>Éviter les erreurs silencieuses en production</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Typer son contenu permet de détecter les erreurs avant la mise en ligne.]]></excerpt:encoded>
+    <wp:post_id>105</wp:post_id>
+    <wp:post_date>2024-10-30 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-10-30 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>content-collections-et-typage</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="technique"><![CDATA[Technique]]></category>
+    <category domain="tag" nicename="astro"><![CDATA[astro]]></category>
+    <category domain="tag" nicename="automatisation"><![CDATA[automatisation]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[305]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[L’accessibilité n’est pas une option de fin de projet]]></title>
+    <link>https://atelier-demo.example/conseils/accessibilite-des-le-depart/</link>
+    <pubDate>Wed, 13 Nov 2024 16:20:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=106</guid>
+    <description><![CDATA[Contrastes, navigation clavier, alternatives textuelles : trois réflexes dès la maquette.]]></description>
+    <content:encoded><![CDATA[<p>Contrastes, navigation clavier, alternatives textuelles : trois réflexes dès la maquette.</p>
+<h2>Le contexte</h2>
+<p>Le projet « L’accessibilité n’est pas une option de fin de projet » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-06.svg" alt="Illustration de l’article L’accessibilité n’est pas une option de fin de projet" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Valider les contrastes en amont</li><li>Tester le parcours au clavier seul</li><li>Écrire des textes alternatifs utiles</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Contrastes, navigation clavier, alternatives textuelles : trois réflexes dès la maquette.]]></excerpt:encoded>
+    <wp:post_id>106</wp:post_id>
+    <wp:post_date>2024-11-13 16:20:00</wp:post_date>
+    <wp:post_date_gmt>2024-11-13 16:20:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>accessibilite-des-le-depart</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="conseils"><![CDATA[Conseils]]></category>
+    <category domain="tag" nicename="accessibilite"><![CDATA[accessibilite]]></category>
+    <category domain="tag" nicename="design"><![CDATA[design]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[306]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Données structurées : ce que Google lit vraiment]]></title>
+    <link>https://atelier-demo.example/technique/donnees-structurees-json-ld/</link>
+    <pubDate>Wed, 27 Nov 2024 10:30:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=107</guid>
+    <description><![CDATA[Article, Organization, BreadcrumbList : trois schémas qui couvrent l’essentiel d’un site vitrine.]]></description>
+    <content:encoded><![CDATA[<p>Article, Organization, BreadcrumbList : trois schémas qui couvrent l’essentiel d’un site vitrine.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Données structurées : ce que Google lit vraiment » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-07.svg" alt="Illustration de l’article Données structurées : ce que Google lit vraiment" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Rester aligné avec le contenu visible</li><li>Éviter le balisage dupliqué</li><li>Vérifier le rendu avec un validateur</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Article, Organization, BreadcrumbList : trois schémas qui couvrent l’essentiel d’un site vitrine.]]></excerpt:encoded>
+    <wp:post_id>107</wp:post_id>
+    <wp:post_date>2024-11-27 10:30:00</wp:post_date>
+    <wp:post_date_gmt>2024-11-27 10:30:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>donnees-structurees-json-ld</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="technique"><![CDATA[Technique]]></category>
+    <category domain="tag" nicename="seo"><![CDATA[seo]]></category>
+    <category domain="tag" nicename="astro"><![CDATA[astro]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[307]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Automatiser la veille de ses concurrents]]></title>
+    <link>https://atelier-demo.example/conseils/automatiser-la-veille/</link>
+    <pubDate>Wed, 11 Dec 2024 08:45:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=108</guid>
+    <description><![CDATA[Un script simple et un cron suffisent pour suivre les évolutions du marché.]]></description>
+    <content:encoded><![CDATA[<p>Un script simple et un cron suffisent pour suivre les évolutions du marché.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Automatiser la veille de ses concurrents » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-08.svg" alt="Illustration de l’article Automatiser la veille de ses concurrents" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Définir une liste de sources réduite</li><li>Stocker les résultats au format JSON</li><li>Relire les signaux avant d’agir</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Un script simple et un cron suffisent pour suivre les évolutions du marché.]]></excerpt:encoded>
+    <wp:post_id>108</wp:post_id>
+    <wp:post_date>2024-12-11 08:45:00</wp:post_date>
+    <wp:post_date_gmt>2024-12-11 08:45:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>automatiser-la-veille</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="conseils"><![CDATA[Conseils]]></category>
+    <category domain="tag" nicename="automatisation"><![CDATA[automatisation]]></category>
+    <category domain="tag" nicename="analytics"><![CDATA[analytics]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[308]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Mesurer la performance sans se tromper de métrique]]></title>
+    <link>https://atelier-demo.example/conseils/mesurer-la-performance/</link>
+    <pubDate>Wed, 08 Jan 2025 13:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=109</guid>
+    <description><![CDATA[LCP, INP, CLS : comprendre ce que racontent vraiment les chiffres.]]></description>
+    <content:encoded><![CDATA[<p>LCP, INP, CLS : comprendre ce que racontent vraiment les chiffres.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Mesurer la performance sans se tromper de métrique » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-09.svg" alt="Illustration de l’article Mesurer la performance sans se tromper de métrique" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Tester sur mobile avant tout</li><li>Comparer dans les mêmes conditions</li><li>Se méfier de la moyenne des labos</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[LCP, INP, CLS : comprendre ce que racontent vraiment les chiffres.]]></excerpt:encoded>
+    <wp:post_id>109</wp:post_id>
+    <wp:post_date>2025-01-08 13:00:00</wp:post_date>
+    <wp:post_date_gmt>2025-01-08 13:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>mesurer-la-performance</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="conseils"><![CDATA[Conseils]]></category>
+    <category domain="tag" nicename="performance"><![CDATA[performance]]></category>
+    <category domain="tag" nicename="analytics"><![CDATA[analytics]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[309]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Sécurité d’un site statique : ce qui change]]></title>
+    <link>https://atelier-demo.example/technique/securite-dun-site-statique/</link>
+    <pubDate>Wed, 22 Jan 2025 15:10:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=110</guid>
+    <description><![CDATA[Moins de surface d’attaque ne veut pas dire zéro vigilance.]]></description>
+    <content:encoded><![CDATA[<p>Moins de surface d’attaque ne veut pas dire zéro vigilance.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Sécurité d’un site statique : ce qui change » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-10.svg" alt="Illustration de l’article Sécurité d’un site statique : ce qui change" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Supprimer les secrets du build</li><li>Contrôler les dépendances</li><li>Surveiller les en-têtes HTTP</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Moins de surface d’attaque ne veut pas dire zéro vigilance.]]></excerpt:encoded>
+    <wp:post_id>110</wp:post_id>
+    <wp:post_date>2025-01-22 15:10:00</wp:post_date>
+    <wp:post_date_gmt>2025-01-22 15:10:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>securite-dun-site-statique</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="technique"><![CDATA[Technique]]></category>
+    <category domain="tag" nicename="securite"><![CDATA[securite]]></category>
+    <category domain="tag" nicename="astro"><![CDATA[astro]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[310]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Cinq ans d’une petite agence, en trois leçons]]></title>
+    <link>https://atelier-demo.example/agence/cinq-ans-dune-petite-agence/</link>
+    <pubDate>Wed, 05 Feb 2025 11:20:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=111</guid>
+    <description><![CDATA[Ce que nous avons appris en accompagnant des structures locales.]]></description>
+    <content:encoded><![CDATA[<p>Ce que nous avons appris en accompagnant des structures locales.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Cinq ans d’une petite agence, en trois leçons » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-11.svg" alt="Illustration de l’article Cinq ans d’une petite agence, en trois leçons" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Écouter avant de proposer</li><li>Livrer moins mais mieux</li><li>Documenter chaque décision</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Ce que nous avons appris en accompagnant des structures locales.]]></excerpt:encoded>
+    <wp:post_id>111</wp:post_id>
+    <wp:post_date>2025-02-05 11:20:00</wp:post_date>
+    <wp:post_date_gmt>2025-02-05 11:20:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>cinq-ans-dune-petite-agence</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="agence"><![CDATA[Agence]]></category>
+    <category domain="tag" nicename="contenu"><![CDATA[contenu]]></category>
+    <category domain="tag" nicename="design"><![CDATA[design]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[311]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Dans les coulisses d’une refonte]]></title>
+    <link>https://atelier-demo.example/agence/dans-les-coulisses-dune-refonte/</link>
+    <pubDate>Wed, 19 Feb 2025 17:05:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=112</guid>
+    <description><![CDATA[De la réunion de cadrage à la mise en ligne : le déroulé réel d’un projet.]]></description>
+    <content:encoded><![CDATA[<p>De la réunion de cadrage à la mise en ligne : le déroulé réel d’un projet.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Dans les coulisses d’une refonte » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-12.svg" alt="Illustration de l’article Dans les coulisses d’une refonte" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Cadrer le périmètre en une page</li><li>Valider les contenus avant l’intégration</li><li>Prévoir une phase de recette</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[De la réunion de cadrage à la mise en ligne : le déroulé réel d’un projet.]]></excerpt:encoded>
+    <wp:post_id>112</wp:post_id>
+    <wp:post_date>2025-02-19 17:05:00</wp:post_date>
+    <wp:post_date_gmt>2025-02-19 17:05:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>dans-les-coulisses-dune-refonte</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="agence"><![CDATA[Agence]]></category>
+    <category domain="tag" nicename="contenu"><![CDATA[contenu]]></category>
+    <category domain="tag" nicename="wordpress"><![CDATA[wordpress]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[312]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Écrire pour le web : la structure avant la forme]]></title>
+    <link>https://atelier-demo.example/conseils/ecrire-pour-le-web/</link>
+    <pubDate>Wed, 05 Mar 2025 09:50:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=113</guid>
+    <description><![CDATA[Titres clairs, paragraphes courts, informations utiles : la recette stable.]]></description>
+    <content:encoded><![CDATA[<p>Titres clairs, paragraphes courts, informations utiles : la recette stable.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Écrire pour le web : la structure avant la forme » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-13.svg" alt="Illustration de l’article Écrire pour le web : la structure avant la forme" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Répondre à la question dès la première phrase</li><li>Découper en sections repérables</li><li>Relire à voix haute</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Titres clairs, paragraphes courts, informations utiles : la recette stable.]]></excerpt:encoded>
+    <wp:post_id>113</wp:post_id>
+    <wp:post_date>2025-03-05 09:50:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-05 09:50:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ecrire-pour-le-web</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="conseils"><![CDATA[Conseils]]></category>
+    <category domain="tag" nicename="contenu"><![CDATA[contenu]]></category>
+    <category domain="tag" nicename="seo"><![CDATA[seo]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[313]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[CI légère pour un site vitrine]]></title>
+    <link>https://atelier-demo.example/technique/ci-legere-pour-un-site-vitrine/</link>
+    <pubDate>Wed, 19 Mar 2025 12:35:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=114</guid>
+    <description><![CDATA[Trois vérifications automatiques qui évitent 80 % des incidents banaux.]]></description>
+    <content:encoded><![CDATA[<p>Trois vérifications automatiques qui évitent 80 % des incidents banaux.</p>
+<h2>Le contexte</h2>
+<p>Le projet « CI légère pour un site vitrine » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-14.svg" alt="Illustration de l’article CI légère pour un site vitrine" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Compiler à chaque pull request</li><li>Valider les liens internes</li><li>Contrôler la forme des métadonnées</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Trois vérifications automatiques qui évitent 80 % des incidents banaux.]]></excerpt:encoded>
+    <wp:post_id>114</wp:post_id>
+    <wp:post_date>2025-03-19 12:35:00</wp:post_date>
+    <wp:post_date_gmt>2025-03-19 12:35:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ci-legere-pour-un-site-vitrine</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="technique"><![CDATA[Technique]]></category>
+    <category domain="tag" nicename="automatisation"><![CDATA[automatisation]]></category>
+    <category domain="tag" nicename="securite"><![CDATA[securite]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[314]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Ce que nous changeons dans nos projets en 2025]]></title>
+    <link>https://atelier-demo.example/agence/ce-que-nous-changeons-en-2025/</link>
+    <pubDate>Wed, 02 Apr 2025 10:10:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=post&p=115</guid>
+    <description><![CDATA[Moins de plugins, plus de scripts ciblés et une attention nouvelle au JSON-LD.]]></description>
+    <content:encoded><![CDATA[<p>Moins de plugins, plus de scripts ciblés et une attention nouvelle au JSON-LD.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Ce que nous changeons dans nos projets en 2025 » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-15.svg" alt="Illustration de l’article Ce que nous changeons dans nos projets en 2025" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Réduire les dépendances par défaut</li><li>Mesurer le JavaScript livré</li><li>Industrialiser les contrôles SEO</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Moins de plugins, plus de scripts ciblés et une attention nouvelle au JSON-LD.]]></excerpt:encoded>
+    <wp:post_id>115</wp:post_id>
+    <wp:post_date>2025-04-02 10:10:00</wp:post_date>
+    <wp:post_date_gmt>2025-04-02 10:10:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>ce-que-nous-changeons-en-2025</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>post</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    <category domain="category" nicename="agence"><![CDATA[Agence]]></category>
+    <category domain="tag" nicename="astro"><![CDATA[astro]]></category>
+    <category domain="tag" nicename="performance"><![CDATA[performance]]></category>
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[315]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Accueil]]></title>
+    <link>https://atelier-demo.example/accueil/</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=page&p=201</guid>
+    <description><![CDATA[Atelier Démo, studio web indépendant pour les structures locales.]]></description>
+    <content:encoded><![CDATA[<p>Atelier Démo, studio web indépendant pour les structures locales.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Accueil » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-16.svg" alt="Illustration de l’article Accueil" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Sites vitrines et e-commerce</li><li>Refonte et migration</li><li>Accompagnement SEO technique</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Atelier Démo, studio web indépendant pour les structures locales.]]></excerpt:encoded>
+    <wp:post_id>201</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>accueil</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[316]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[À propos]]></title>
+    <link>https://atelier-demo.example/a-propos/</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=page&p=202</guid>
+    <description><![CDATA[Une équipe réduite, des projets suivis de bout en bout.]]></description>
+    <content:encoded><![CDATA[<p>Une équipe réduite, des projets suivis de bout en bout.</p>
+<h2>Le contexte</h2>
+<p>Le projet « À propos » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-17.svg" alt="Illustration de l’article À propos" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Une approche directe</li><li>Des délais tenables</li><li>Des livrables documentés</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Une équipe réduite, des projets suivis de bout en bout.]]></excerpt:encoded>
+    <wp:post_id>202</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>a-propos</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[317]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Services]]></title>
+    <link>https://atelier-demo.example/services/</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=page&p=203</guid>
+    <description><![CDATA[De la stratégie à la mise en ligne, avec des prestations clairement cadrées.]]></description>
+    <content:encoded><![CDATA[<p>De la stratégie à la mise en ligne, avec des prestations clairement cadrées.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Services » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-18.svg" alt="Illustration de l’article Services" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Conception et intégration</li><li>Migration WordPress</li><li>Audit et suivi SEO</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[De la stratégie à la mise en ligne, avec des prestations clairement cadrées.]]></excerpt:encoded>
+    <wp:post_id>203</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>services</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[318]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Réalisations]]></title>
+    <link>https://atelier-demo.example/realisations/</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=page&p=204</guid>
+    <description><![CDATA[Quelques projets fictifs présentant notre manière de travailler.]]></description>
+    <content:encoded><![CDATA[<p>Quelques projets fictifs présentant notre manière de travailler.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Réalisations » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-19.svg" alt="Illustration de l’article Réalisations" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Refonte d’un site associatif</li><li>Migration d’un catalogue produit</li><li>Refonte d’un site de formation</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Quelques projets fictifs présentant notre manière de travailler.]]></excerpt:encoded>
+    <wp:post_id>204</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>realisations</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[319]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Contact]]></title>
+    <link>https://atelier-demo.example/contact/</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=page&p=205</guid>
+    <description><![CDATA[Parlons de votre projet, sans engagement.]]></description>
+    <content:encoded><![CDATA[<p>Parlons de votre projet, sans engagement.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Contact » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-20.svg" alt="Illustration de l’article Contact" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Un premier échange de 30 minutes</li><li>Une réponse sous 48 heures</li><li>Un devis écrit et daté</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Parlons de votre projet, sans engagement.]]></excerpt:encoded>
+    <wp:post_id>205</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>contact</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[320]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Mentions légales]]></title>
+    <link>https://atelier-demo.example/mentions-legales/</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <dc:creator><![CDATA[Auteur fictif]]></dc:creator>
+    <guid isPermaLink="false">https://atelier-demo.example/?post_type=page&p=206</guid>
+    <description><![CDATA[Informations légales du site de démonstration.]]></description>
+    <content:encoded><![CDATA[<p>Informations légales du site de démonstration.</p>
+<h2>Le contexte</h2>
+<p>Le projet « Mentions légales » illustre une situation courante : des contenus utiles, mais une architecture qui ne suit plus les usages. Nous commençons toujours par un inventaire précis avant de toucher au code.</p>
+<figure><img src="https://atelier-demo.example/wp-content/uploads/image-21.svg" alt="Illustration de l’article Mentions légales" /><figcaption>Visuel de démonstration.</figcaption></figure>
+<h2>Ce que nous retenons</h2>
+<ul><li>Éditeur fictif</li><li>Hébergement fictif</li><li>Contenu de démonstration</li></ul>
+<h2>La suite</h2>
+<p>Une migration réussie se juge sur trois points : des URL stables, des temps de chargement mesurés et un contenu que l’équipe peut toujours faire évoluer.</p>]]></content:encoded>
+    <excerpt:encoded><![CDATA[Informations légales du site de démonstration.]]></excerpt:encoded>
+    <wp:post_id>206</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:comment_status>closed</wp:comment_status>
+    <wp:ping_status>closed</wp:ping_status>
+    <wp:post_name>mentions-legales</wp:post_name>
+    <wp:status>publish</wp:status>
+    <wp:post_parent>0</wp:post_parent>
+    <wp:menu_order>0</wp:menu_order>
+    <wp:post_type>page</wp:post_type>
+    <wp:post_password></wp:post_password>
+    <wp:is_sticky>0</wp:is_sticky>
+    
+    <wp:postmeta><wp:meta_key>_thumbnail_id</wp:meta_key><wp:meta_value><![CDATA[321]]></wp:meta_value></wp:postmeta>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 1]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-01.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-01.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>301</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-1</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>101</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-01.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 2]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-02.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-02.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>302</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-2</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>102</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-02.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 3]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-03.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-03.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>303</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-3</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>103</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-03.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 4]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-04.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-04.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>304</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-4</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>104</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-04.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 5]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-05.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-05.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>305</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-5</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>105</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-05.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 6]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-06.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-06.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>306</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-6</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>106</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-06.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 7]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-07.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-07.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>307</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-7</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>107</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-07.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 8]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-08.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-08.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>308</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-8</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>108</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-08.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 9]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-09.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-09.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>309</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-9</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>109</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-09.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 10]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-10.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-10.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>310</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-10</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>110</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-10.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 11]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-11.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-11.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>311</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-11</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>111</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-11.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 12]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-12.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-12.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>312</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-12</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>112</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-12.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 13]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-13.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-13.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>313</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-13</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>113</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-13.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 14]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-14.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-14.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>314</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-14</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>114</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-14.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 15]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-15.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-15.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>315</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-15</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>115</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-15.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 16]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-16.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-16.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>316</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-16</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>101</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-16.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 17]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-17.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-17.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>317</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-17</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>102</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-17.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 18]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-18.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-18.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>318</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-18</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>103</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-18.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 19]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-19.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-19.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>319</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-19</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>104</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-19.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 20]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-20.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-20.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>320</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-20</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>105</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-20.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 21]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-21.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-21.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>321</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-21</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>106</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-21.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 22]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-22.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-22.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>322</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-22</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>107</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-22.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 23]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-23.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-23.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>323</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-23</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>108</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-23.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 24]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-24.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-24.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>324</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-24</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>109</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-24.svg</wp:attachment_url>
+  </item>
+  <item>
+    <title><![CDATA[Visuel 25]]></title>
+    <link>https://atelier-demo.example/wp-content/uploads/image-25.svg</link>
+    <pubDate>Tue, 20 Aug 2024 09:00:00 GMT</pubDate>
+    <guid isPermaLink="false">https://atelier-demo.example/wp-content/uploads/image-25.svg</guid>
+    <description><![CDATA[]]></description>
+    <content:encoded><![CDATA[]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>325</wp:post_id>
+    <wp:post_date>2024-08-20 09:00:00</wp:post_date>
+    <wp:post_date_gmt>2024-08-20 09:00:00</wp:post_date_gmt>
+    <wp:post_name>visuel-25</wp:post_name>
+    <wp:status>inherit</wp:status>
+    <wp:post_parent>110</wp:post_parent>
+    <wp:post_type>attachment</wp:post_type>
+    <wp:attachment_url>https://atelier-demo.example/wp-content/uploads/image-25.svg</wp:attachment_url>
+  </item>
+</channel>
+</rss>
